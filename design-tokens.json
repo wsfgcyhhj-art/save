@@ -1,0 +1,60 @@
+{
+  "colors": {
+    "bg/canvas": "#F5F8F6",
+    "bg/surface": "#FFFFFF",
+    "brand/primary": "#16A34A",
+    "brand/primary-hover": "#15803D",
+    "brand/soft": "#DCFCE7",
+    "status/recycle": "#F59E0B",
+    "status/recycle-soft": "#FEF3C7",
+    "status/dropoff": "#0284C7",
+    "status/dropoff-soft": "#E0F2FE",
+    "text/primary": "#0F1F17",
+    "text/secondary": "#52665A",
+    "border/subtle": "#E2ECE6",
+    "status/danger": "#B42318",
+    "status/danger-soft": "#FEE4E2"
+  },
+  "font": "Manrope",
+  "typography": {
+    "H1": {
+      "size": 28,
+      "weight": 700,
+      "lineHeight": 34,
+      "letterSpacing": -0.56
+    },
+    "H2": {
+      "size": 22,
+      "weight": 700,
+      "lineHeight": 28
+    },
+    "H3": {
+      "size": 16,
+      "weight": 600,
+      "lineHeight": 22
+    },
+    "Body": {
+      "size": 14,
+      "weight": 400,
+      "lineHeight": 20
+    },
+    "Caption": {
+      "size": 12,
+      "weight": 600,
+      "lineHeight": 16
+    }
+  },
+  "radius": {
+    "card": 20,
+    "image": 16,
+    "button": 12,
+    "input": 12,
+    "badge": 999
+  },
+  "cardShadow": {
+    "x": 0,
+    "y": 4,
+    "blur": 20,
+    "color": "#0F1F170A"
+  }
+}

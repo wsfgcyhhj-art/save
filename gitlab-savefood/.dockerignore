@@ -1,0 +1,13 @@
+.venv
+venv
+__pycache__
+*.pyc
+*.pyo
+.git
+.env
+media
+static
+**/node_modules
+frontend/build
+frontend/test-results
+frontend/playwright-report

@@ -1,0 +1,57 @@
+{
+  "contract": "SaveFood brief: Manrope, supplied palette, 390x844 mobile, 1440x900 desktop with 480px content, 20 mobile states, UI kit, end-to-end demo and native import package.",
+  "targetViewports": [
+    "390x844",
+    "1440x900"
+  ],
+  "accessibility": {
+    "status": "partial",
+    "evidence": "Field labels, visible keyboard focus, modal focus loop and Escape tested. Reduced-motion styles supplied. The specified #16A34A/white pairing has approximately 3.3:1 contrast for small button text; full WCAG AA is not claimed."
+  },
+  "responsive": {
+    "status": "pass",
+    "evidence": "All 20 mobile states use a 390x844 frame. No document-level horizontal overflow in 19 static states; analysis state exercised during the timed E2E flow. Desktop root 1440x900 with centered 480x800 card at x480 y50."
+  },
+  "contentStates": {
+    "loading": {
+      "status": "pass",
+      "evidence": "AI-analysis screen appears, then advances after 1200ms."
+    },
+    "empty": {
+      "status": "pass",
+      "evidence": "Searching zzz in list produces empty result and reset restores requests."
+    },
+    "error": {
+      "status": "pass",
+      "evidence": "Analysis without photo is blocked; incorrect demo verification code shows inline error."
+    },
+    "partial": {
+      "status": "not-applicable",
+      "reason": "This self-contained design prototype uses complete bundled fixtures and has no remote partial response."
+    },
+    "success": {
+      "status": "pass",
+      "evidence": "Request published, delivery completed, 200 points added, 300 redeemed, 350 remain, valid demo QR shown; volunteer addition increases team count to 15."
+    },
+    "permission": {
+      "status": "pass",
+      "evidence": "Volunteer role requires manager confirmation in UI, team access can be revoked in the demo; no actual RBAC/backend is claimed."
+    }
+  },
+  "renderedEvidence": [
+    {
+      "viewport": "390x844",
+      "artifact": "screenshots/mobile-map.png",
+      "observation": "Map, 7 category pins, four filters, map/list switch, selected request bottom sheet, sticky CTA and navigation are visible."
+    },
+    {
+      "viewport": "1440x900",
+      "artifact": "screenshots/desktop-home.png",
+      "observation": "Centered 480px content on mint background, Russian Manrope typography and source palette."
+    }
+  ],
+  "nativeFigma": {
+    "status": "not-run",
+    "reason": "File creation succeeded; MCP read/write calls were blocked by the Starter monthly quota. Import plugin syntax and semantic scene validated, runtime and final native visual review pending."
+  }
+}

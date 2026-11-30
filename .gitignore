@@ -1,0 +1,7 @@
+.playwright-mcp/
+__pycache__/
+.idea/
+.env
+.env.*
+!.env.example
+node_modules/
